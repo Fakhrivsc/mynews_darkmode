@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyNews (Fakhri) - Dark Mode</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">MyNews (Fakhri)</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item me-2">
+            <select id="categorySelect" class="form-select form-select-sm bg-secondary text-light">
+              <option value="all" selected>Semua Kategori</option>
+              <option value="teknologi">Teknologi</option>
+              <option value="olahraga">Olahraga</option>
+              <option value="bisnis">Bisnis</option>
+              <option value="hiburan">Hiburan</option>
+              <option value="terkini">Terkini</option>
+              <option value="kesehatan">Kesehatan</option>
+              <option value="pendidikan">Pendidikan</option>
+            </select>
+          </li>
+          <li class="nav-item ms-2">
+            <input id="searchInput" class="form-control form-control-sm bg-secondary text-light border-0" type="search" placeholder="Cari judul...">
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="container my-4">
+    <div class="row mb-3">
+      <div class="col">
+        <div class="p-4 rounded-3 bg-dark-700 shadow-sm">
+          <h1 class="h4 mb-1 text-light">MyNews - Dark Mode</h1>
+          <p class="mb-0 text-muted">Website berita sederhana untuk tugas UTS. Gunakan filter & pencarian.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="newsGrid" class="row g-3">
+
+      <!-- Teknologi -->
+      <div class="col-sm-6 col-lg-4" data-category="teknologi">
+        <div class="card h-100 card-dark">
+          <img src="https://picsum.photos/seed/tech1/800/450" class="card-img-top" alt="Inovasi AI">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Inovasi AI Bikin Hidup Lebih Mudah</h5>
+            <p class="card-text text-muted small">Perkembangan AI terbaru membantu efisiensi kerja di banyak sektor.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <span class="badge badge-tech">Teknologi</span>
+              <button class="btn btn-sm btn-outline-light read-more" data-title="Inovasi AI Bikin Hidup Lebih Mudah" data-image="https://picsum.photos/seed/tech1/1200/700" data-content="Isi lengkap berita tentang inovasi AI: contoh penggunaan, dampak di industri, dan studi kasus singkat.">Read More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Olahraga -->
+      <div class="col-sm-6 col-lg-4" data-category="olahraga">
+        <div class="card h-100 card-dark">
+          <img src="https://picsum.photos/seed/sport1/800/450" class="card-img-top" alt="Kejuaraan Lokal">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Kejuaraan Lokal Berlangsung Seru</h5>
+            <p class="card-text text-muted small">Pertandingan final menegangkan di stadion kota.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <span class="badge badge-sport">Olahraga</span>
+              <button class="btn btn-sm btn-outline-light read-more" data-title="Kejuaraan Lokal Berlangsung Seru" data-image="https://picsum.photos/seed/sport1/1200/700" data-content="Detail pertandingan, skor akhir, dan komentar pelatih.">Read More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bisnis -->
+      <div class="col-sm-6 col-lg-4" data-category="bisnis">
+        <div class="card h-100 card-dark">
+          <img src="https://picsum.photos/seed/biz1/800/450" class="card-img-top" alt="Startup Pendanaan">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Startup Lokal Dapat Pendanaan</h5>
+            <p class="card-text text-muted small">Pendanaan seri A membantu ekspansi pasar.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <span class="badge badge-biz">Bisnis</span>
+              <button class="btn btn-sm btn-outline-light read-more" data-title="Startup Lokal Dapat Pendanaan" data-image="https://picsum.photos/seed/biz1/1200/700" data-content="Detail tentang investor, jumlah pendanaan, dan rencana penggunaan dana.">Read More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hiburan -->
+      <div class="col-sm-6 col-lg-4" data-category="hiburan">
+        <div class="card h-100 card-dark">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=60" class="card-img-top" alt="Hiburan">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Film Baru Pecahkan Rekor Penonton</h5>
+            <p class="card-text text-muted small">Film terbaru meraih box office dan rekor penonton di akhir pekan.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <span class="badge badge-ent">Hiburan</span>
+              <button class="btn btn-sm btn-outline-light read-more" data-title="Film Baru Pecahkan Rekor Penonton" data-image="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1200&q=60" data-content="Liputan tentang film, ulasan kritikus, dan penjelasan mengapa film ini populer.">Read More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Terkini -->
+      <div class="col-sm-6 col-lg-4" data-category="terkini">
+        <div class="card h-100 card-dark">
+          <img src="https://images.unsplash.com/photo-1508873699372-7ae0f3f36c9b?auto=format&fit=crop&w=800&q=60" class="card-img-top" alt="Terkini">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Cuaca Ekstrem Terjadi di Beberapa Wilayah</h5>
+            <p class="card-text text-muted small">Beberapa daerah mengalami hujan lebat dan peringatan dini telah diumumkan.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <span class="badge badge-now">Terkini</span>
+              <button class="btn btn-sm btn-outline-light read-more" data-title="Cuaca Ekstrem Terjadi di Beberapa Wilayah" data-image="https://images.unsplash.com/photo-1508873699372-7ae0f3f36c9b?auto=format&fit=crop&w=1200&q=60" data-content="Informasi lokasi terdampak, himbauan keselamatan, dan cara bantuan darurat.">Read More</button>
+            </div>MyNews (Fakhri)
+            
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Kesehatan -->
+      <div class="col-sm-6 col-lg-4" data-category="kesehatan">
+        <div class="card h-100 card-dark">
+          <img src="https://images.unsplash.com/photo-1576765607924-3f7b198d7d63?auto=format&fit=crop&w=800&q=60" class="card-img-top" alt="Kesehatan">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Tips Menjaga Pola Tidur di Era Digital</h5>
+            <p class="card-text text-muted small">Strategi sederhana untuk meningkatkan kualitas tidur meski sering menggunakan gadget.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <span class="badge badge-health">Kesehatan</span>
+              <button class="btn btn-sm btn-outline-light read-more" data-title="Tips Menjaga Pola Tidur di Era Digital" data-image="https://images.unsplash.com/photo-1576765607924-3f7b198d7d63?auto=format&fit=crop&w=1200&q=60" data-content="Tips praktis: rutinitas malam, batasi layar, dan rekomendasi waktu tidur.">Read More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pendidikan -->
+      <div class="col-sm-6 col-lg-4" data-category="pendidikan">
+        <div class="card h-100 card-dark">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=60" class="card-img-top" alt="Pendidikan">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Mahasiswa Raih Prestasi di Ajang Internasional</h5>
+            <p class="card-text text-muted small">Tim mahasiswa membawa pulang penghargaan pada kompetisi internasional.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <span class="badge badge-edu">Pendidikan</span>
+              <button class="btn btn-sm btn-outline-light read-more" data-title="Mahasiswa Raih Prestasi di Ajang Internasional" data-image="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1200&q=60" data-content="Ulasan prestasi, profil tim, dan rencana mereka ke depan.">Read More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div> <!-- row -->
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-center text-light py-4">
+    <div class="container">
+      <p class="mb-1">MyNews – Website belajar untuk tugas UTS. Dibuat oleh <strong>Fakhri</strong></p>
+      <small class="text-muted">Gunakan fitur filter & pencarian. Semua konten hanya contoh.</small>
+    </div>
+  </footer>
+
+  <!-- MODAL Read More -->
+  <div class="modal fade" id="readModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-0">
+          <h5 id="modalTitle" class="modal-title"></h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img id="modalImage" src="" alt="" class="img-fluid mb-3 w-100" />
+          <div id="modalContent"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- jQuery & Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+/* styles.css - Dark mode for MyNews */
+:root{
+  --bg: #0f1115;
+  --card: #121316;
+  --muted: #9aa0a6;
+  --accent: #0dcaf0;
+  --radius: 12px;
+}
+
+*{box-sizing:border-box}
+body{
+  background: var(--bg);
+  color: #e8eef6;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  margin:0;
+  padding:0;
+}
+
+/* container card */
+.card-dark{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.03);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* image */
+.card-img-top{
+  height: 190px;
+  object-fit: cover;
+  display:block;
+}
+
+/* title & text */
+.card-title{ color: #f1f5f9; font-weight:600; }
+.card-text{ color: var(--muted); }
+
+/* badges custom colors */
+.badge-tech{ background:#0d6efd; color:#fff; }
+.badge-sport{ background:#198754; color:#fff; }
+.badge-biz{ background:#ffc107; color:#000; }
+.badge-ent{ background:#d63384; color:#fff; }
+.badge-now{ background:#0dcaf0; color:#000; }
+.badge-health{ background:#20c997; color:#000; }
+.badge-edu{ background:#6f42c1; color:#fff; }
+
+/* navbar inputs */
+.form-select, .form-control{ border:0; }
+
+/* hero box */
+.bg-dark-700{ background: rgba(255,255,255,0.02); border-radius: 10px; }
+
+/* footer */
+footer small.text-muted{ color:#9aa0a6; }
+
+/* responsive tweaks */
+@media (max-width:576px){
+  .card-img-top{ height:150px; }
+}
